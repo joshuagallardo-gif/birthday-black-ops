@@ -1,0 +1,842 @@
+{
+  "globals": {
+    "idle": [
+      "Welcome back, boyo…I missed ya",
+      "So…whatchya doing for your big day?",
+      "You gonna login or what?"
+    ],
+    "onLoginSuccess": [
+      "Heeeey…logged in. Way to go boyo!"
+    ],
+    "onLoginFail": [
+      "Wait a darn minute…you ain’t boyo",
+      "I see what you’re try’n to do. Impersonating the Birthday Boyo to find out where his super exclusive party is gonna take place.",
+      "Maybe you should ask me for a hint…you throw me a bone I’ll throw you a bone.",
+      "It’s not his real name, I’ll tell you that!",
+      "This here portal is full of riddles and tricks…you gotta think creative like.",
+      "I can tell you’re having a hard time so let me do you a solid. The username has something to do with BB",
+      "Having a hard time with the access code…maybe the countdown timer can help you."
+    ],
+    "onHintCooldown": []
+  },
+  "acts": [
+    {
+      "id": "act1",
+      "puzzles": [
+        {
+          "id": "a1",
+          "title": "B-Day Origin - KSKA (ICAO)",
+          "subtitle": "Archival Medical Record",
+          "prompts": {
+            "neutral": [
+              "Hey, let me give you a word of advice…there are three acts to this whole secret invite thing and you gotta answer all the questions correctly. Each answer gives you a part of a key. You get all the parts of the keys, you can combine them to unlock the invite."
+            ],
+            "wrong": [
+              "To the uninitiated those codes probably just look like random letters, but they’re not!",
+              "You ever heard of ChatGPT or Google perchance boyo?",
+              "You wanna get in or what?"
+            ],
+            "hint": [
+              "Here’s the thing, Birthday Boyo was actually born in a real place. What’s the place?",
+              "Nice try but wrong…you know what a synonym is? Try something like prettykid.",
+              "Don’t tell anyone boyo, but uh…it’s the AFB in Spokane."
+            ],
+            "success": [
+              "You did it, nice job boyo"
+            ]
+          }
+        },
+        {
+          "id": "a2",
+          "title": "Second Question - #2",
+          "subtitle": "Clocking In (Show jpeg of my redacted birth certificate)",
+          "prompts": {
+            "neutral": [
+              "Clocking in…that’s a euphemism for birth. Birthday…birth. It’s a theme here."
+            ],
+            "wrong": [
+              "Put on your observant hat, boyo",
+              "I’m bored, pal…come on already"
+            ],
+            "hint": [
+              "Did you see the birth certificate, that might have what you need pal",
+              "There are a lot of 2’s on this riddle"
+            ],
+            "success": [
+              "Hey, good for you…you made it through the second riddle. Get it? Second riddle…like second as in time. It’s another euphemism or pun or whatever."
+            ]
+          }
+        },
+        {
+          "id": "a3",
+          "title": "BASIC TRAINING",
+          "subtitle": "Archives youth operations",
+          "prompts": {
+            "neutral": [
+              "So…how’s it going?",
+              "Don’t mind me, I’m just staring at your mouse"
+            ],
+            "wrong": [
+              "You wouldn’t know anything about a youth program would you, boyo? ",
+              "<singing> Oh, say can you…see get this one right already?"
+            ],
+            "hint": [
+              "Someone you know who knows Birthday Boyo must know about this, you know?",
+              "Birthday Boyo’s led a lot of squads, but I bet this one started with the letter “A”"
+            ],
+            "success": [
+              "Good job there, might you be one of Birthday Boyo’s acolytes perchance?"
+            ]
+          }
+        },
+        {
+          "id": "a4",
+          "title": "COS SAFEHOUSE",
+          "subtitle": "Plan B",
+          "prompts": {
+            "neutral": [
+              "What the heck? I didn’t write this…just say’n",
+              "I think it’s looking for one word"
+            ],
+            "wrong": [
+              "I’m not even gonna give you a hard time on this one",
+              "Just kidding, you’re dumb"
+            ],
+            "hint": [
+              "I think it’s asking for where Birthday Boyo lives",
+              "You know, there was this old cartoon of a secret agent squirrel…what was his name, again?",
+              "Dead man tells no TAILs…but I just did. Love ya boyo!"
+            ],
+            "success": [
+              "Okay, I’m gonna be honest with you, not your finest moment but we made it through, and that’s all that matters."
+            ]
+          }
+        },
+        {
+          "id": "a5",
+          "title": "KL DEEPDIVE",
+          "subtitle": "Security Footage (link https://www.youtube.com/watch?v=vZvlQObjL8o)",
+          "prompts": {
+            "neutral": [
+              "The Spire…great video game if you’ve never played it.",
+              "The video game comment was totally unrelated, stay focused"
+            ],
+            "wrong": [
+              "Oh, so close! Or not.",
+              "C’mon boyo, you’re smarter than that. "
+            ],
+            "hint": [
+              "I KL you! That’s uh, an Achmed joke…you know, cause we look alike.",
+              "You might wanna click on “Security Footage” up there and see what happens!",
+              "BB used to live where that spire is",
+              "Try the name of the building like this: BUILDING 123. You owe me boyo"
+            ],
+            "success": [
+              "Bet you didn’t know you could click on some of the text and it opens up Youtube videos, did ya boyo?"
+            ]
+          }
+        },
+        {
+          "id": "a6",
+          "title": "REDACTION",
+          "subtitle": "Archival Footage :19 (https://www.youtube.com/watch?v=4hQ0ILw1P7o)",
+          "prompts": {
+            "neutral": [
+              "RED ACTION…just kidding, that won’t help you pal",
+              "You’re doing real good pal, keep going"
+            ],
+            "wrong": [
+              "You’re doing real bad boyo, stop it",
+              "I wonder how many of these riddles there are?"
+            ],
+            "hint": [
+              "You might wanna click on “Archival Footage” up there and see what happens!",
+              "Birthday Boyo loves that movie. Check 19 seconds in.",
+              "So it’s a name he no longer associates with…disavowed it and all."
+            ],
+            "success": [
+              "Good thing I’m already dead, because this is taking an eternity. Just kidding, but uh, can you hurry it up already?"
+            ]
+          }
+        },
+        {
+          "id": "a7",
+          "title": "\"EN TAPAS\"",
+          "subtitle": "PSYOPs",
+          "prompts": {
+            "neutral": [
+              "Ah, who doesn’t love a good TAPAS",
+              "What does “EN” stand for?"
+            ],
+            "wrong": [
+              "What riddle are we on again? Number 7 or 8? ",
+              "I don’t like your personality! I’m only teasing…and giving you a free hint."
+            ],
+            "hint": [
+              "EN are the first two letters of the particular TAPAS used here",
+              "Some people think it’s a Christian cult",
+              "I’m not a 2 but let me help you out anyway.",
+              "It’s his ENNEAGRAM stupid! 7w8. Sheesh, I did that for myself."
+            ],
+            "success": [
+              "Sorry, that was a little harsh. You’re doing great boyo! We’ll get through this. You watch and see."
+            ]
+          }
+        },
+        {
+          "id": "a8",
+          "title": "WIDGET",
+          "subtitle": "Genius Match",
+          "prompts": {
+            "neutral": [
+              "Hey, you got this. ",
+              "Less red, more keys unlocked…what do you say, boyo?"
+            ],
+            "wrong": [
+              "This one is an easy Google, let me just tell you that pal",
+              "You’re not a genius, sorry to break it to you…but somebody had to"
+            ],
+            "hint": [
+              "A real genius wouldn’t need hints",
+              "Okay, deep breaths boyo. WIDGET is an acronym",
+              "At this point you might as well try every combination of those letters like GETWID…there’s only 720 unique combinations.",
+              "I’ll wait. "
+            ],
+            "success": [
+              "Hey, you got through that one pretty quick, boyo ; )"
+            ]
+          }
+        },
+        {
+          "id": "a9",
+          "title": "STANDARD ISSUE",
+          "subtitle": "Black Cup",
+          "prompts": {
+            "neutral": [
+              "Ah yes, one of Birthday Boyo’s favorite earthly possessions",
+              "These letters are much easier than the last riddle…there are only 4 and they can’t be re-arranged."
+            ],
+            "wrong": [
+              "Why’d I have to get stuck with you, boyo. Some other imposter probably got this first try!",
+              "You can always give up…I won’t stop you"
+            ],
+            "hint": [
+              "You’re getting warmer…or staying warm I should say",
+              "Very expensive brand but worth it, especially if you have a pro deal",
+              "Birthday Boyo’s already got like 5 of these, but if you want to buy him one they cost about $25"
+            ],
+            "success": [
+              "Alright! That’s what I like to see!"
+            ]
+          }
+        },
+        {
+          "id": "a10",
+          "title": "STANDARD ISSUE",
+          "subtitle": "Black Car",
+          "prompts": {
+            "neutral": [
+              "I hear these are standard issue for Radius employees",
+              "Did you know you can name a Tesla? My name is Skelly…nice to meet you, boyo!"
+            ],
+            "wrong": [
+              "The prompt practically gives this one away, pal",
+              "Just ask for a hint already"
+            ],
+            "hint": [
+              "So a little backstory on this…back when Birthday Boyo was living in KL, the locals used to say this word all the time",
+              "Rhymes with TESLA",
+              "I refuse. I’ve literally given you so many hints. We need boundaries, boyo"
+            ],
+            "success": [
+              "Look at you using your smarticle particles"
+            ]
+          }
+        },
+        {
+          "id": "a11",
+          "title": "THE MOTHER OF ALL",
+          "subtitle": "Birthdays",
+          "prompts": {
+            "neutral": [
+              "Too easy…next question!",
+              "Good chance you were there recently…,gasp> I’ve said too much"
+            ],
+            "wrong": [
+              "You’re making me want to say another 4 letter word...",
+              "I was going to say GOOD"
+            ],
+            "hint": [
+              "It’s MOAB. The answer is MOAB. I can’t take this anymore."
+            ],
+            "success": [
+              "GOOD for you!"
+            ]
+          }
+        },
+        {
+          "id": "a12",
+          "title": "STANDARD RATIONS",
+          "subtitle": "MRE - 237325",
+          "prompts": {
+            "neutral": [
+              "Lucky you ",
+              "They’re great!"
+            ],
+            "wrong": [
+              "C’mon, work with me here. I’m practically spoon-feeding you these",
+              "You are a serial, uh, bad answer-er"
+            ],
+            "hint": [
+              "Boyo…you’re better than this but if you make it through this, I want you to clear your browser cookie crisps to save us the embarrassment of how many times you’ve asked for hints.",
+              "Say it nice and slow, boyo…”see real”.",
+              "Someone didn’t eat their wheaties today. Do you see what you’re making me do. I’m onto you. You know these answers. You’re just getting laughs at my expense.",
+              "That hurts, you know."
+            ],
+            "success": [
+              "Like a champ! Alright, let’s get that first key and move to ACT II already"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "act2",
+      "puzzles": [
+        {
+          "id": "b1",
+          "title": "SPLINTER CELL",
+          "subtitle": "Emblem match",
+          "prompts": {
+            "neutral": [
+              "ACT II…congratulations boyo",
+              "Birthday Boyo’s got a great team, including me!"
+            ],
+            "wrong": [
+              "You must not be on the tech team, just saying",
+              "What company is BB the CEO of?"
+            ],
+            "hint": [
+              "First word - Radius",
+              "Second word - You’re an idiot",
+              "What’s the shortened form of operations?"
+            ],
+            "success": [
+              "I am cursed to watch your mouse…and help you."
+            ]
+          }
+        },
+        {
+          "id": "b2",
+          "title": "CODEC //",
+          "subtitle": "Otacon ( link https://www.youtube.com/watch?v=NkUWzEBM01g)",
+          "prompts": {
+            "neutral": [
+              "Let me see you hover the mouse over “Otacon”",
+              "If you know, you know…you know?"
+            ],
+            "wrong": [
+              "You clearly didn't know, did you boyo?",
+              "Otacooooooooon!"
+            ],
+            "hint": [
+              "So the Chinese Zodiak has animals",
+              "And each person has a year that’s assigned to them which corresponds to said animals",
+              "Okay boyo, this animal slithers on the ground. Can you tell me what animal does that? Good job, boyo. Here’s a cookie."
+            ],
+            "success": [
+              "BB’s callsign was a Black Mamba because he ate one in Africa that one time."
+            ]
+          }
+        },
+        {
+          "id": "b3",
+          "title": "BEBOP BROADCAST",
+          "subtitle": "\"Shucks Howdy\"",
+          "prompts": {
+            "neutral": [
+              "Great soundtrack"
+            ],
+            "wrong": [
+              "Out of beef boyo?",
+              "I promise with minimal effort you could have AI solve this one for you"
+            ],
+            "hint": [
+              "See you Space Cowboy",
+              "Bounty Hunters, boyo, bounty hunters",
+              "Name of Bounty Hunter show in the anime Cowboy Bebop…it’s okay. I don’t not hate you."
+            ],
+            "success": [
+              "We’re seeing how far the rabbit hole goes, huh boyo?"
+            ]
+          }
+        },
+        {
+          "id": "b4",
+          "title": "TANIS TAT2",
+          "subtitle": "1:08/4:16 (links to https://www.youtube.com/watch?v=khVSwVxgVIM)",
+          "prompts": {
+            "neutral": [
+              "This one might be a bit tough for you, kid",
+              "I’m programmed with over "
+            ],
+            "wrong": [
+              "Snakes, why’d it have to be snakes",
+              "You belong in a museum"
+            ],
+            "hint": [
+              "Click the timestamp up there boyo!",
+              "Hey boyo! Did you know that I am programmed with over 6 million forms of communication",
+              "The all-time Indiana Jones easter egg"
+            ],
+            "success": [
+              "Never tell me the odds"
+            ]
+          }
+        },
+        {
+          "id": "b5",
+          "title": "HOUSE OF HADES",
+          "subtitle": "Myth family tree",
+          "prompts": {
+            "neutral": [
+              "Guess what, this is my favorite riddle!",
+              "I miss that boyo"
+            ],
+            "wrong": [
+              "Take your best shot boyo",
+              "Watching you get this wrong is hell"
+            ],
+            "hint": [
+              "One of Birthday Boyo’s favorite protagonists",
+              "Some call me Schelemus",
+              "If you get this one right, you’re either really into Greek Mythology or good video games…or you just googled it."
+            ],
+            "success": [
+              "Ah, sweet release!"
+            ]
+          }
+        },
+        {
+          "id": "b6",
+          "title": "CROSS CULTUREAL CANDIDATES",
+          "subtitle": "Figure It Out",
+          "prompts": {
+            "neutral": [
+              "Oho, a worthy riddle",
+              "I’m no stranger to Greek"
+            ],
+            "wrong": [
+              "It said, “Figure it out”, okay boyo?",
+              "Wrong!"
+            ],
+            "hint": [
+              "Birthday Boyo and his Wingman led this together if memory serves right.",
+              "It’s all Greek to me",
+              "Another group that BB led that starts with “A”…what is it with this guy?"
+            ],
+            "success": [
+              "Good times."
+            ]
+          }
+        },
+        {
+          "id": "b7",
+          "title": "BB-BFF",
+          "subtitle": "Completed all missions together",
+          "prompts": {
+            "neutral": [
+              "I’m gonna be offended if the answer ain’t “Skelly”.",
+              "I can be your wingman too, ya know…jk, you can’t afford me, boyo"
+            ],
+            "wrong": [
+              "This one really is just that easy",
+              "I’ll say it again…this one is easy."
+            ],
+            "hint": [
+              "C’mon Broseph",
+              "He works on the Radius Learning team",
+              "Some call him “Mr. Rolfe”"
+            ],
+            "success": [
+              "Good guy."
+            ]
+          }
+        },
+        {
+          "id": "b8",
+          "title": "RECON ARTISTS",
+          "subtitle": "NATO phonetics",
+          "prompts": {
+            "neutral": [
+              "This whole thing is like a shell game",
+              "Did you know N’s word is November? Furthermore did you know, “ND” stands for Nuclear Disarmament and the flag signal for that makes up the peace sign? "
+            ],
+            "wrong": [
+              "They say, “Forgiveness is divine” but you’re killing me…good thing I’m already dead boyo.",
+              "Cowabunga, boyo"
+            ],
+            "hint": [
+              "Isn’t M - Mike, not “Mikey”?",
+              "Cowabunga, boyo",
+              "Who did all them paintings on the Sistine Chapel?"
+            ],
+            "success": [
+              "Go Ninja Go Ninja Go!"
+            ]
+          }
+        },
+        {
+          "id": "b9",
+          "title": "CONTOUR KIT",
+          "subtitle": "Topographic Apparel",
+          "prompts": {
+            "neutral": [
+              "Kinda boring question if you ask me",
+              "I could watch your mouse for hours"
+            ],
+            "wrong": [
+              "Whoops",
+              "You’ll get ‘em next time, boyo"
+            ],
+            "hint": [
+              "Colorado-based brand",
+              "Topo-graphical"
+            ],
+            "success": [
+              "We prevail boyo"
+            ]
+          }
+        },
+        {
+          "id": "b10",
+          "title": "WHITE ROOM",
+          "subtitle": "Training Facility",
+          "prompts": {
+            "neutral": [
+              "I think this is supposed to be like Black Widow was trained in the Red Room",
+              "And like Black Widow, BB was trained by his mother"
+            ],
+            "wrong": [
+              "What do we do when we fall boyo?",
+              "Good thing this isn’t a life or death scenario"
+            ],
+            "hint": [
+              "The white room isn’t racist…it’s literally a big room that’s all white.",
+              "And you play a certain sport in it…happens to be Birthday Boyo’s favorite sport."
+            ],
+            "success": [
+              "Victory"
+            ]
+          }
+        },
+        {
+          "id": "b11",
+          "title": "CHRONOS",
+          "subtitle": "Microbrand",
+          "prompts": {
+            "neutral": [
+              "BB was clearly running out of ideas for riddles with this one",
+              "Watch and learn boyo"
+            ],
+            "wrong": [
+              "That would be incorrect",
+              "Time’s ticking boyo"
+            ],
+            "hint": [
+              "Can you imagine completing these riddles in VR?",
+              "Listen, I heard the answer means “weather” in Norwegian. "
+            ],
+            "success": [
+              "About time you got that one"
+            ]
+          }
+        },
+        {
+          "id": "b12",
+          "title": "SECTOR 7",
+          "subtitle": "Resistance codename",
+          "prompts": {
+            "neutral": [
+              "One of the all-time greats right here",
+              "BB also stands for a certain brewry"
+            ],
+            "wrong": [
+              "Hey Buster, you better focus",
+              "Are you finally going to get this one?"
+            ],
+            "hint": [
+              "Foxtrot Foxtrot VII",
+              "Basically planeteers",
+              "Also a certain Colorado sports team"
+            ],
+            "success": [
+              "Remember that one when you get to the SSB riddle"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "act3",
+      "puzzles": [
+        {
+          "id": "c1",
+          "title": "MURPHEY'S LAW",
+          "subtitle": "Tars Dust",
+          "prompts": {
+            "neutral": [
+              "What’s the worst that could happen?",
+              "You’re getting real close boyo"
+            ],
+            "wrong": [
+              "Stellar try there",
+              "Do not go gentle into that good night boyo"
+            ],
+            "hint": [
+              "There’s a Hans Zimmer track that goes real well with this one",
+              "Don’t go boyo, you’re almost there!",
+              "Morse Code"
+            ],
+            "success": [
+              "Alright, alright, alright boyo"
+            ]
+          }
+        },
+        {
+          "id": "c2",
+          "title": "COLD FRONT",
+          "subtitle": "Weather brief",
+          "prompts": {
+            "neutral": [
+              "What’s the weather like in November?",
+              "Make sure to feel the grass boyo"
+            ],
+            "wrong": [
+              "Getting warmer",
+              "Getting colder"
+            ],
+            "hint": [
+              "It’s not a toga, it’s a…",
+              "Not cold but not quite hot",
+              "I think Birthday Boyo is trying to tell you something about the party."
+            ],
+            "success": [
+              "Did you know BB Vibe Coded this whole thing?"
+            ]
+          }
+        },
+        {
+          "id": "c3",
+          "title": "AMMO",
+          "subtitle": "Field kit manifest (Links to https://www.youtube.com/watch?v=bqob7xWXqZw)",
+          "prompts": {
+            "neutral": [
+              "“Guns…lots of guns”",
+              "I mean, “Blasters…lots of blasters”"
+            ],
+            "wrong": [
+              "Nerd",
+              "Smooth move ex-lax"
+            ],
+            "hint": [
+              "Hey boyo, did you check to see if there were any of those video links hiding anywhere?",
+              "N-strike, Elite 2.0, Rival, Hyper",
+              "It’s ____ or nothing boyo!"
+            ],
+            "success": [
+              "I think he’s trying to tell you something part 2"
+            ]
+          }
+        },
+        {
+          "id": "c4",
+          "title": "CONTAINMENT Z",
+          "subtitle": "lvls 1-3",
+          "prompts": {
+            "neutral": [
+              "Oldie but a goodie",
+              "I’m not one of these just so you know"
+            ],
+            "wrong": [
+              "Don’t worry, you’ll be safe because you don’t got much brains.",
+              "If I had a dollar for every brain you don’t have, I’d have $1 boyo"
+            ],
+            "hint": [
+              "If you know Birthday Boyo at all, you saw this one coming",
+              "BRAAAAAINS BOYOOOO",
+              "You’ll play the part nicely"
+            ],
+            "success": [
+              "I think he’s trying to tell you something part 3"
+            ]
+          }
+        },
+        {
+          "id": "c5",
+          "title": "SPECIALIZED TRAINING",
+          "subtitle": "\"Black Mamba\"",
+          "prompts": {
+            "neutral": [],
+            "wrong": [],
+            "hint": [],
+            "success": []
+          }
+        },
+        {
+          "id": "c6",
+          "title": "BLACK SPEECH",
+          "subtitle": "Ring inscription (partial)",
+          "prompts": {
+            "neutral": [
+              "I’m just gonna say it…if you can’t answer this one first try, don’t bother coming to no party boyo",
+              "We should have another marathon"
+            ],
+            "wrong": [
+              "You need to think long and hard about your life, okay boyo?",
+              "I’m gonna assume you’re doing this on purpose to see what I’ll say",
+              "Stop it, I’m just going to say something we both shall regret",
+              "Gû kîbum kelkum-ishi, burzum-ishi. Akha gûm-ishi ashi gurum.",
+              "ERROR!"
+            ],
+            "hint": [
+              "Nay boyo",
+              "Nay, I say",
+              "…",
+              "You shall not pass boyo"
+            ],
+            "success": [
+              "<whispers> for Frodo"
+            ]
+          }
+        },
+        {
+          "id": "c7",
+          "title": "CLOUD RULE",
+          "subtitle": "Work doctrine (Henry Cloud)",
+          "prompts": {
+            "neutral": [
+              "I’m gonna be honest with you…I don’t know about this one."
+            ],
+            "wrong": [
+              "Permission to give you some feedback…you’re not very good at this",
+              "1-10, I’d give you a 4"
+            ],
+            "hint": [
+              "Well, there’s only 100 percents, so you could try all the numbers up to 100",
+              "You know what, you’ve been asking for too many hints and I think we need some boundaries boyo",
+              "Full transparency…the answer is 10"
+            ],
+            "success": [
+              "Oh, that’s what it means…"
+            ]
+          }
+        },
+        {
+          "id": "c8",
+          "title": "EISENHOWER",
+          "subtitle": "Quadrants board drag-and-drop",
+          "prompts": {
+            "neutral": [
+              "What is oft urgent tis not always important boyo",
+              "Take your time, no rush"
+            ],
+            "wrong": [
+              "That answer was neither urgent nor important",
+              "May I recommend to you “The 7 Habits of Highly Effective People” because, boyo, you are not effective"
+            ],
+            "hint": [
+              "2 characters - a letter and then a number",
+              "This is too urgent, the clock is ticking boyo!",
+              "Q2"
+            ],
+            "success": [
+              "Getting real close now boyo!"
+            ]
+          }
+        },
+        {
+          "id": "c9",
+          "title": "BONNIE",
+          "subtitle": "Bike silhouette ID",
+          "prompts": {
+            "neutral": [
+              "Ah, where would Birthday Boyo be without his trusty stead?",
+              "Four wheels moves the body but two wheel moves the soul"
+            ],
+            "wrong": [
+              "Your answer was not a triumph"
+            ],
+            "hint": [
+              "They stopped making the beauties right before BB was born, and didn’t pick it up again until 2001.",
+              "They call ‘em “bonnies” but drop the “i” for the answer boyo",
+              "It’s spelled…w-h-y a-r-e y-o-u t-h-e w-a-y y-o-u a-r-e"
+            ],
+            "success": [
+              "My time has come boyo"
+            ]
+          }
+        },
+        {
+          "id": "c10",
+          "title": "LIMIT BREAK",
+          "subtitle": "Roster grid",
+          "prompts": {
+            "neutral": [
+              "Also makes for a good birthday bash",
+              "Hope you got that DLC boyo"
+            ],
+            "wrong": [
+              "Not even close",
+              "Your main maybe"
+            ],
+            "hint": [
+              "SOLDIER",
+              "Big anime blonde hair, carries a huge sword, popular with the ladies",
+              "The big cotton looking things in the sky, boyo?"
+            ],
+            "success": [
+              "Let’s be on our way boyo"
+            ]
+          }
+        },
+        {
+          "id": "c11",
+          "title": "CENDAWAN JAHAT",
+          "subtitle": "ewww",
+          "prompts": {
+            "neutral": [
+              "Not gonna lie, this one seems pretty random to me"
+            ],
+            "wrong": [
+              "No comment",
+              "Believe in yourself…even if I don’t"
+            ],
+            "hint": [
+              "How about I don’t help you so that you can say you did something by yourself?",
+              "It’s Bahasa Malay",
+              "Google Translate",
+              "The literal answer is “MUSHROOMS”...co-dependant much boyo?"
+            ],
+            "success": [
+              "Remember me boyo…and goodbye"
+            ]
+          }
+        },
+        {
+          "id": "c12",
+          "title": "RENDEZVOUS",
+          "subtitle": "Final ops page",
+          "prompts": {
+            "neutral": [],
+            "wrong": [],
+            "hint": [],
+            "success": [
+              "Hey! You did it! I knew you had it in you the whole time boyo! So just for old time’s sake let me spell it out for you boyo…If you want to come to the Birthday Boyo’s party just enter those coordinates into a map app and be there on November 19th, at 7pm. Dress warm and bring a Nerf gun, cause you’ll need to shoot some zombies. Well, it’s been a real pleasure, boyo…stay safe and remember to write once and awhile. I’m going to miss this little thing we had going on where you literally didn’t do anything and I had to do all the work. And let’s just be honest…I mean, let me give you some 10% - any of the time that I wasn’t doing the work for you, you were using ChatGPT, Gemini, GROK, Co-Pilot, or Siri. Just kidding about Siri…”Hey Siri! You’re about as smart as this boyo here.” Anyway, do me a favor and make the Birthday Boyo feel like a million bucks. Maybe tell him how much he means to you. You know he’s doing all this for you right? The guy is like 36 years old. He can’t keep this up forever….he needs a good night sleep and his back is gett’n real bad so take it easy on the guy. Anyway, tell him “Happy Birthday” for his old friend Skelly. XOXOxo"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

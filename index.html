@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Birthday Black Ops</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Matrix canvas background -->
+    <canvas id="matrixCanvas" aria-hidden="true"></canvas>
+
+    <!-- Overlay UI -->
+    <div class="overlay">
+      <main class="layout">
+        <!-- Mission briefing -->
+        <section class="portal" aria-live="polite">
+          <header class="portal-header">
+            <h1>Birthday Black Ops</h1>
+            <p class="briefing">
+              Validate that you know confirmed intel about the Birthday Boy. Solve each act in sequence to unlock the invite.
+            </p>
+          </header>
+
+          <div class="status-bar">
+            <div class="timer-label">Countdown to launch:</div>
+            <div id="countdown" class="timer-display">24:00:00</div>
+          </div>
+
+          <div id="main-panel" class="terminal-panel" aria-live="polite"></div>
+          <div class="portal-intel">
+            <section id="intel-panel" class="intel-card" aria-live="polite"></section>
+          </div>
+        </section>
+
+        <!-- Skelly panel -->
+        <aside class="skull-panel">
+          <div class="skull-column">
+            <div
+              id="skull-scene"
+              class="skull-viewer"
+              style="
+                width: 100%;
+                height: 260px;
+                position: relative;
+              "
+            ></div>
+            <div class="skull-caption">Moderator: Skelly</div>
+            <section class="skelly-dialogue" aria-live="polite">
+              <div class="skelly-actions">
+                <button type="button" id="skelly-hint-btn" class="secondary">Ask Skelly for a Hint</button>
+              </div>
+              <div id="skelly-log" class="skelly-log"></div>
+            </section>
+            <section id="progress-panel" class="intel-card floating" aria-live="polite"></section>
+          </div>
+        </aside>
+      </main>
+    </div>
+    <div id="asset-modal" class="asset-modal" aria-hidden="true">
+      <div class="asset-modal__backdrop"></div>
+      <figure class="asset-modal__content">
+        <button type="button" class="asset-modal__close" aria-label="Close asset preview">&times;</button>
+        <img alt="Expanded asset" />
+        <figcaption></figcaption>
+      </figure>
+    </div>
+
+    <script src="script.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js"
+        }
+      }
+    </script>
+    <script type="module" src="three-scene.js"></script>
+  </body>
+</html>

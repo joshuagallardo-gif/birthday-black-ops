@@ -22,7 +22,7 @@ const puzzleRegistry = {
     {
       id: 'act1',
       name: 'ACT I — 0RGIN BR3ACH 6',
-      metaDescription: 'Act I meta: Use rule "last letter -> mod 10; read B,G,J,L" to get 1 9 0 0. Enter 19:00.',
+      metaDescription: 'Act I meta: Use rule "last letter -> mod 10; read B,G,J,L" to assemble the code.',
       metaSubmissionLabel: 'Enter time (HH:MM)',
       metaDigitsOrder: ['B', 'G', 'J', 'L'],
       puzzles: [
@@ -305,7 +305,7 @@ const puzzleRegistry = {
           title: 'BLACK SPEECH',
           subtitle: 'Ring inscription',
           prompt: '"Complete the clause: One ring to rule them all, one ring to find them, One ring to bring them all..."',
-          accepted: ['AND IN THE DARKNESS BINDS THEM', 'BINDS THEM', 'BINDSTHEM'],
+          accepted: ['AND IN THE DARKNESS BIND THEM', 'BIND THEM', 'BINDTHEM'],
           shard: '81640',
         },
         {
@@ -664,9 +664,7 @@ class SkellyManager {
   requestHint() {
     if (!this.data) return;
     if (!state.gatePassed) {
-      if (!this.sayGlobal('onLoginFail')) {
-        this.enqueue('No more gate intel, boyo.');
-      }
+      this.sayGlobal('onLoginFail');
       return;
     }
     if (!this.activePuzzleId) {
